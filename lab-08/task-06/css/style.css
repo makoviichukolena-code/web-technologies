@@ -26,8 +26,6 @@ body {
   text-align: center;
 }
 
-/* Макет для парних номерів: 6 рівнів, 28 блоків.
-   Сітка з 12 колонок ділиться націло на 1, 2, 3, 4, 6 та 12 блоків у рядку. */
 .tree {
   display: grid;
   grid-template-columns: repeat(var(--tree-columns), 1fr);
@@ -50,7 +48,6 @@ body {
   counter-increment: block;
 }
 
-/* Нумерація блоків через згенерований вміст */
 .tree__item::before {
   content: counter(block);
 }
@@ -79,7 +76,7 @@ body {
   grid-column: span 1;
 }
 
-/* Планшети */
+
 @media (max-width: 768px) {
   :root {
     --page-padding: 16px;
@@ -92,7 +89,7 @@ body {
   }
 }
 
-/* Смартфони */
+
 @media (max-width: 576px) {
   :root {
     --page-padding: 8px;
