@@ -1,4 +1,4 @@
-/* Спосіб 2: grid-template-areas. Підхід mobile-first. */
+
 
 .layout__block--header {
   grid-area: header;
@@ -24,7 +24,6 @@
   grid-area: footer;
 }
 
-/* Mobile */
 .layout {
   grid-template-columns: 1fr;
   grid-template-rows: auto auto 1fr auto auto auto;
@@ -37,7 +36,6 @@
     "footer";
 }
 
-/* Tablet */
 @media (min-width: 768px) {
   .layout {
     grid-template-columns: 1fr 4fr;
@@ -50,7 +48,6 @@
   }
 }
 
-/* Desktop */
 @media (min-width: 992px) {
   .layout {
     grid-template-columns: 1fr 4fr 1fr;

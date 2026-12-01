@@ -1,13 +1,8 @@
-/* Спосіб 1: колонки та рядки (grid-template-columns + grid-template-rows,
-   розміщення елементів за номерами ліній). Підхід mobile-first. */
-
-/* Mobile: одна колонка, порядок: header, navigation, main, sidebar, ads, footer */
 .layout {
   grid-template-columns: 1fr;
   grid-template-rows: auto auto 1fr auto auto auto;
 }
 
-/* Tablet */
 @media (min-width: 768px) {
   .layout {
     grid-template-columns: 1fr 4fr;
@@ -45,7 +40,6 @@
   }
 }
 
-/* Desktop */
 @media (min-width: 992px) {
   .layout {
     grid-template-columns: 1fr 4fr 1fr;

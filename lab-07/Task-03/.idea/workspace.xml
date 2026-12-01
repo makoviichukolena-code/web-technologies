@@ -5,7 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="469e8628-7cf0-4142-aed8-d3c1479b85cb" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-03/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-03/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/../../lab-08/task-03/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../lab-08/task-04/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/../../lab-08/task-04/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/beach-stars.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/blossom-meadow.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/cloud-bear.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/cloud-faces.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/forest-sunbeams.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/heart-cloud.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/heather-sunset.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/moon-branches.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/mountain-wildflowers.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/images/pink-field.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../lab-08/task-04/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../lab-08/task-04/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,24 +46,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -67,6 +81,7 @@
       <workItem from="1795569113196" duration="141000" />
       <workItem from="1795569263663" duration="5000" />
       <workItem from="1795569296947" duration="4567000" />
+      <workItem from="1796131570591" duration="2000" />
     </task>
     <servers />
   </component>

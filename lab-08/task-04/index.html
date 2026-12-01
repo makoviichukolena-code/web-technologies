@@ -3,46 +3,107 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Галерея фотографій</title>
+    <title>Японія: картки</title>
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <main>
-      <h1 class="page-title">Галерея фотографій</h1>
+      <h1 class="page-title">Японія: вулиці, ліхтарі та сакура</h1>
 
-      <ul class="gallery">
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/forest-sunbeams.jpg" alt="Промені сонця крізь дерева в лісі біля потічка" />
-        </li>
-        <li class="gallery__item gallery__item--main">
-          <img class="gallery__image" src="images/mountain-wildflowers.jpg" alt="Польові квіти на тлі гір і рожевого неба" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/blossom-meadow.jpg" alt="Квітуче дерево та галявина у променях сонця" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/pink-field.jpg" alt="Поле з рожевими квітами на заході сонця" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/heather-sunset.jpg" alt="Вересові пагорби на рожевому заході сонця" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/beach-stars.jpg" alt="Морський берег із хвилями на заході сонця" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/cloud-faces.jpg" alt="Усміхнені хмаринки на блакитному небі" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/cloud-bear.jpg" alt="Хмара у формі ведмедика, що малює сонце" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/heart-cloud.jpg" alt="Квітка на фоні хмари у формі серця над морем" />
-        </li>
-        <li class="gallery__item">
-          <img class="gallery__image" src="images/moon-branches.jpg" alt="Повний місяць крізь гілки з квітами над водою" />
-        </li>
-      </ul>
+      <section class="cards">
+        <article class="card card--featured">
+          <img class="card__image" src="images/street-pagoda-spring.jpg" alt="Вузька вулиця з дерев’яними будинками, цвітіння сакури та пагода на тлі гори" />
+          <div class="card__body">
+            <h2 class="card__title">Весна на старій вулиці</h2>
+            <p class="card__text">
+              Цвітіння сакури в Японії триває лише кілька днів, тому люди
+              приходять помилуватися ним на вулиці, до парків і храмів.
+            </p>
+            <h3 class="card__subtitle">Сітка вулиць і площ</h3>
+            <figure class="card__figure">
+              <div class="card__diagram" aria-hidden="true">
+                <div class="card__diagram-cell card__diagram-cell--wide"></div>
+                <div class="card__diagram-cell"></div>
+                <div class="card__diagram-cell"></div>
+                <div class="card__diagram-cell"></div>
+                <div class="card__diagram-cell card__diagram-cell--wide"></div>
+                <div class="card__diagram-cell"></div>
+                <div class="card__diagram-cell card__diagram-cell--wide"></div>
+                <div class="card__diagram-cell card__diagram-cell--wide"></div>
+              </div>
+              <figcaption class="card__caption">Схема: 4 колонки та 3 рядки сітки</figcaption>
+            </figure>
+            <p class="card__text">
+              Вузькі вулички вкриті пелюстками, а дерев’яні будинки з
+              черепичними дахами створюють спокійну та затишну атмосферу.
+            </p>
+            <button class="card__button" type="button">Дізнатися більше</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="images/pagoda-night.jpg" alt="Нічна вулиця з підсвіченою багатоярусною пагодою та гілками сакури" />
+          <div class="card__body">
+            <h2 class="card__title">Пагода вночі</h2>
+            <p class="card__text">
+              Після заходу сонця вулиці стихають, а силует пагоди чітко
+              вимальовується на темному небі.
+            </p>
+            <button class="card__button" type="button">Ось як</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="images/rainy-path-pavilion.jpg" alt="Мокра від дощу доріжка, сакура та дерев’яний павільйон із ліхтарями" />
+          <div class="card__body">
+            <h2 class="card__title">Дощовий вечір</h2>
+            <p class="card__text">
+              Пелюстки сакури падають на мокру доріжку, а теплі ліхтарі
+              відбиваються у калюжах.
+            </p>
+            <button class="card__button" type="button">Читати далі</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="images/tram-sea-sunset.jpg" alt="Зелений трамвай на залізничному переїзді біля моря на заході сонця" />
+          <div class="card__body">
+            <h2 class="card__title">Трамвай біля моря</h2>
+            <p class="card__text">
+              Уявіть: ви стоїте на переїзді, повз проїжджає старий трамвай, а
+              за ним сяє море в променях вечірнього сонця. Довгий текст, який
+              не вміщується в картці, буде акуратно обрізаний, щоб не ламати
+              макет сторінки.
+            </p>
+            <button class="card__button" type="button">Просто зроби це</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="images/umbrella-garden.jpg" alt="Паперова парасолька під цвітучою сакурою біля кам’яного ліхтаря та свічок" />
+          <div class="card__body">
+            <h2 class="card__title">Парасолька в саду</h2>
+            <p class="card__text">
+              Кам’яний ліхтар, свічки на сходах і паперова парасолька
+              створюють казкову картину японського саду.
+            </p>
+            <button class="card__button" type="button">Ось чому</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="images/lantern-street-night.jpg" alt="Вечірня вулиця з паперовими ліхтарями, сакурою та людьми в кімоно" />
+          <div class="card__body">
+            <h2 class="card__title">Вечірні ліхтарі та дуже довга назва картки, що не вміщується в один рядок</h2>
+            <p class="card__text">
+              Червоні ліхтарі вздовж дерев’яних будинків і цвітіння сакури
+              освітлюють вулицю, де гуляють люди в традиційному одязі.
+            </p>
+            <button class="card__button" type="button">Перейти</button>
+          </div>
+        </article>
+      </section>
     </main>
   </body>
 </html>
