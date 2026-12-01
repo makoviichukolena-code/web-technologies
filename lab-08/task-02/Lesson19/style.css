@@ -1,0 +1,80 @@
+:root {
+    --yellow: #ffc600;
+    --black: #272727;
+    --pink: #f93d66;
+    --purple: #6d47d9;
+    --base-font-size: 10px;
+    --item-font-size: 35px;
+    --page-margin: 50px;
+    --albums-cols: repeat(auto-fit, minmax(300px, 1fr));
+    --albums-gap: 20px;
+    --album-bg: rgba(255, 255, 255, 0.2);
+    --album-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    --album-padding: 20px;
+    --album-cols: 150px 1fr;
+    --album-gap: 10px;
+    --album-align: center;
+    --album-color: white;
+    --album-weight: 100;
+    --artwork-width: 100%;
+    --p-margin: 0 0 20px 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 900;
+    font-size: var(--base-font-size);
+    color: var(--black);
+    text-shadow: 0 2px 0 rgba(0, 0, 0, 0.07);
+}
+
+body {
+    background-image: linear-gradient(110deg, var(--pink), var(--purple));
+    min-height: calc(100vh - (var(--page-margin) * 2));
+    margin: var(--page-margin);
+    letter-spacing: -1px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0 0 5px 0;
+}
+
+p {
+    margin: var(--p-margin);
+}
+
+.albums {
+    display: grid;
+    grid-template-columns: var(--albums-cols);
+    grid-gap: var(--albums-gap);
+}
+
+.album {
+    background: var(--album-bg);
+    box-shadow: var(--album-shadow);
+    padding: var(--album-padding);
+    display: grid;
+    grid-template-columns: var(--album-cols);
+    grid-gap: var(--album-gap);
+    align-items: var(--album-align);
+    color: var(--album-color);
+    font-weight: var(--album-weight);
+}
+
+.album__artwork {
+    width: var(--artwork-width);
+}

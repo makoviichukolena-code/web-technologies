@@ -1,0 +1,140 @@
+:root {
+    --yellow: #ffc600;
+    --black: #272727;
+    --pink: #f93d66;
+    --purple: #6d47d9;
+    --base-font-size: 10px;
+    --item-font-size: 35px;
+    --page-margin: 50px;
+    --gallery-cols: repeat(auto-fill, 100px);
+    --gallery-rows: 100px;
+    --gallery-flow: dense;
+    --overlay-bg: rgba(0, 0, 0, 0.7);
+    --overlay-z: 2;
+    --overlay-figure-bg: white;
+    --overlay-figure-width: 700px;
+    --overlay-figure-padding: 20px;
+    --overlay-img-width: 100%;
+    --p-margin: 0 0 20px 0;
+    --close-color: white;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 900;
+    font-size: var(--base-font-size);
+    color: var(--black);
+    text-shadow: 0 2px 0 rgba(0, 0, 0, 0.07);
+}
+
+body {
+    background-image: linear-gradient(to right, #F93D66, #6D47D9);
+    min-height: calc(100vh - (var(--page-margin) * 2));
+    margin: var(--page-margin);
+    letter-spacing: -1px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0 0 5px 0;
+}
+
+p {
+    margin: var(--p-margin);
+}
+
+.close {
+    background: none;
+    color: var(--close-color);
+    border: 0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: var(--gallery-cols);
+    grid-auto-rows: var(--gallery-rows);
+    grid-auto-flow: var(--gallery-flow);
+}
+
+.item {
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1;
+    grid-template-rows: 1;
+}
+
+.item img {
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item__overlay {
+    background: red;
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+}
+
+.item.v2 {
+    grid-row: span 2;
+}
+
+.item.v3 {
+    grid-row: span 3;
+}
+
+.item.v4 {
+    grid-row: span 4;
+}
+
+.item.h2 {
+    grid-column: span 2;
+}
+
+.item.h3 {
+    grid-column: span 3;
+}
+
+.item.h4 {
+    grid-column: span 4;
+}
+
+.overlay {
+    position: fixed;
+    background: var(--overlay-bg);
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: none;
+    z-index: var(--overlay-z);
+}
+
+.overlay.open {
+    display: grid;
+}
+
+.overlay figure {
+    background: var(--overlay-figure-bg);
+    width: var(--overlay-figure-width);
+    padding: var(--overlay-figure-padding);
+}
+
+.overlay img {
+    width: var(--overlay-img-width);
+}
