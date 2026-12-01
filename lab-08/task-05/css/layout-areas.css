@@ -1,0 +1,64 @@
+/* Спосіб 2: grid-template-areas. Підхід mobile-first. */
+
+.layout__block--header {
+  grid-area: header;
+}
+
+.layout__block--navigation {
+  grid-area: navigation;
+}
+
+.layout__block--main {
+  grid-area: main;
+}
+
+.layout__block--sidebar {
+  grid-area: sidebar;
+}
+
+.layout__block--ads {
+  grid-area: ads;
+}
+
+.layout__block--footer {
+  grid-area: footer;
+}
+
+/* Mobile */
+.layout {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr auto auto auto;
+  grid-template-areas:
+    "header"
+    "navigation"
+    "main"
+    "sidebar"
+    "ads"
+    "footer";
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "header header"
+      "navigation navigation"
+      "sidebar main"
+      "ads footer";
+  }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+  .layout {
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "header header header"
+      "sidebar navigation ads"
+      "sidebar main ads"
+      "footer footer footer";
+  }
+}

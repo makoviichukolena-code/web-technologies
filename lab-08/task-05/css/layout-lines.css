@@ -1,0 +1,84 @@
+/* Спосіб 1: колонки та рядки (grid-template-columns + grid-template-rows,
+   розміщення елементів за номерами ліній). Підхід mobile-first. */
+
+/* Mobile: одна колонка, порядок: header, navigation, main, sidebar, ads, footer */
+.layout {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr auto auto auto;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: auto auto 1fr auto;
+  }
+
+  .layout__block--header {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .layout__block--navigation {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .layout__block--sidebar {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .layout__block--main {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .layout__block--ads {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .layout__block--footer {
+    grid-column: 2;
+    grid-row: 4;
+  }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+  .layout {
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+  }
+
+  .layout__block--header {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .layout__block--sidebar {
+    grid-column: 1;
+    grid-row: 2 / 4;
+  }
+
+  .layout__block--navigation {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .layout__block--main {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .layout__block--ads {
+    grid-column: 3;
+    grid-row: 2 / 4;
+  }
+
+  .layout__block--footer {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+}

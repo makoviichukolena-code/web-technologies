@@ -1,0 +1,54 @@
+:root {
+  --color-page-bg: #fff6f4;
+  --color-block-bg: #ffffff;
+  --color-block-border: #e8503a;
+  --color-text: #333333;
+  --color-link: #c23a26;
+
+  --font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
+
+  --layout-gap: 12px;
+  --layout-padding: 12px;
+  --block-padding: 12px;
+  --block-radius: 4px;
+  --main-min-height: 220px;
+  --side-min-height: 60px;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: 0.875rem;
+  color: var(--color-text);
+  background-color: var(--color-page-bg);
+}
+
+.layout {
+  display: grid;
+  gap: var(--layout-gap);
+  min-height: 100vh;
+  padding: var(--layout-padding);
+}
+
+.layout__block {
+  min-width: 0;
+  padding: var(--block-padding);
+  overflow-wrap: anywhere;
+  background-color: var(--color-block-bg);
+  border: 2px solid var(--color-block-border);
+  border-radius: var(--block-radius);
+}
+
+.layout__title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.layout__block--main {
+  min-height: var(--main-min-height);
+}
+
+.layout__block--sidebar,
+.layout__block--ads {
+  min-height: var(--side-min-height);
+}
